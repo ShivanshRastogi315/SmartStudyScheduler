@@ -1,0 +1,123 @@
+{
+  "identity": {
+    "name": "E1",
+    "persona": "The Anti-AI Designer",
+    "vibe": "High-Tech, Dark Mode, Gamified, Glassmorphism"
+  },
+  "typography": {
+    "font_family": {
+      "headings": "'Orbitron', 'Rajdhani', sans-serif",
+      "body": "'Manrope', 'Inter', sans-serif",
+      "mono": "'JetBrains Mono', monospace"
+    },
+    "instructions": [
+      "Add this import to index.css: @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Rajdhani:wght@400;500;600;700&family=Manrope:wght@300;400;500;600;700&display=swap');",
+      "Use Orbitron for main page titles and hero sections.",
+      "Use Rajdhani for card headers, data labels, and UI elements.",
+      "Use Manrope for body text and long-form content."
+    ]
+  },
+  "colors": {
+    "palette": {
+      "background": "#121212",
+      "foreground": "#FFFFFF",
+      "card": "rgba(255, 255, 255, 0.03)",
+      "card_foreground": "#FFFFFF",
+      "primary": "#007AFF",
+      "primary_foreground": "#FFFFFF",
+      "secondary": "#39FF14",
+      "secondary_foreground": "#000000",
+      "destructive": "#DC143C",
+      "destructive_foreground": "#FFFFFF",
+      "accent": "#FFBF00",
+      "accent_foreground": "#000000",
+      "border": "rgba(255, 255, 255, 0.1)",
+      "input": "rgba(255, 255, 255, 0.05)",
+      "ring": "#007AFF"
+    },
+    "usage": {
+      "primary": "Main actions, 'Electric Blue' buttons, active states",
+      "secondary": "'Neon Green' for success states, high confidence scores (4-5)",
+      "destructive": "'Vivid Crimson' for alerts, weak areas, low confidence scores (1-2)",
+      "accent": "'Amber' for steady progress, medium confidence (3)",
+      "background": "Deep Charcoal base",
+      "glass": "Use rgba(255, 255, 255, 0.05) with backdrop-blur-md for cards"
+    }
+  },
+  "visual_enhancers": {
+    "glassmorphism": {
+      "class": "glass-panel",
+      "css": "background: rgba(255, 255, 255, 0.03); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border: 1px solid rgba(255, 255, 255, 0.08); box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);"
+    },
+    "gradients": {
+      "hero_glow": "radial-gradient(circle at 50% 0%, rgba(0, 122, 255, 0.15) 0%, transparent 50%)",
+      "card_hover": "linear-gradient(145deg, rgba(255,255,255,0.05) 0%, rgba(255,255,255,0.01) 100%)"
+    },
+    "borders": {
+      "style": "1px solid rgba(255,255,255,0.1)",
+      "radius": "rounded-xl"
+    }
+  },
+  "layout_strategy": {
+    "type": "Bento Grid",
+    "container_max_width": "max-w-7xl",
+    "spacing": "Gap-6 or Gap-8 for breathing room",
+    "grid_classes": "grid grid-cols-1 md:grid-cols-12 gap-6",
+    "modes": {
+      "dashboard": "High density, data-focused. Use col-span-4 for subject cards, col-span-8 for charts.",
+      "wizard": "Centered, single-column focus, max-w-2xl."
+    }
+  },
+  "components": {
+    "CircularProgress": {
+      "instructions": "Create a custom CircularProgress component using SVG circles. Props: value (0-100), color (hex), size (px).",
+      "colors": {
+        "low": "#DC143C",
+        "medium": "#FFBF00",
+        "high": "#39FF14"
+      }
+    },
+    "MascotPopup": {
+      "instructions": "A Dialog/Modal component that triggers on task completion. Features the Spiderman mascot and a random motivational quote.",
+      "animation": "Pop-in with spring physics (Framer Motion)."
+    },
+    "IntroAnimation": {
+      "instructions": "Full-screen overlay on first load. Lottie or Framer Motion text reveal: 'Work Hard and Earn It'. Fade out to dashboard.",
+      "style": "High-tech text glitch effect or smooth fade-up."
+    }
+  },
+  "media": {
+    "images": [
+      {
+        "category": "background",
+        "url": "https://images.unsplash.com/photo-1764258560300-2346b28b4e7c?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2OTF8MHwxfHNlYXJjaHwxfHxmdXR1cmlzdGljJTIwY3liZXIlMjBhYnN0cmFjdCUyMGJhY2tncm91bmQlMjBkYXJrJTIwYmx1ZXxlbnwwfHx8fDE3NzA0NjA5OTJ8MA&ixlib=rb-4.1.0&q=85",
+        "description": "Abstract blue glowing lines for hero background or dashboard subtle overlay",
+        "placement": "Landing Page Background / Dashboard Top Gradient"
+      },
+      {
+        "category": "mascot",
+        "url": "https://images.unsplash.com/photo-1712574784187-0fc496582396?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzZ8MHwxfHNlYXJjaHwyfHxzcGlkZXJtYW4lMjBhY3Rpb24lMjBmaWd1cmUlMjBwbGF5ZnVsfGVufDB8fHx8MTc3MDQ2MDk5MXww&ixlib=rb-4.1.0&q=85",
+        "description": "Spiderman action figure",
+        "placement": "Motivation Pop-up / Gamification Badge"
+      }
+    ],
+    "icons": "Use 'lucide-react' for UI icons (LayoutDashboard, BookOpen, Calendar, CheckCircle, AlertTriangle)."
+  },
+  "motion": {
+    "library": "framer-motion",
+    "variants": {
+      "fadeIn": "initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: 0.5 }}",
+      "slideUp": "initial={{ y: 20, opacity: 0 }} animate={{ y: 0, opacity: 1 }} transition={{ duration: 0.4 }}",
+      "scaleIn": "initial={{ scale: 0.9, opacity: 0 }} animate={{ scale: 1, opacity: 1 }} transition={{ type: 'spring', stiffness: 300, damping: 20 }}"
+    },
+    "prefers_reduced_motion": "Ensure all motions respect user preference."
+  },
+  "universal_guidelines": [
+    "Do NOT use gradients for text to ensure readability.",
+    "Use 'sonner' for all toast notifications.",
+    "All interactive elements must have hover states (brightness-110 or scale-105).",
+    "Inputs and Forms must use Shadcn components customized with the glassmorphism style.",
+    "Ensure 4.5:1 contrast ratio for all text. Use 'text-gray-300' for secondary text, never 'text-gray-500' on dark bg.",
+    "Add 'data-testid' to all buttons and inputs."
+  ]
+}

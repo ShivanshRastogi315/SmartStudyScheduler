@@ -1,2 +1,1 @@
-# SmartStudyScheduler
-Ace your exams with confidence
+# Here are your Instructions
